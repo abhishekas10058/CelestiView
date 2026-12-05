@@ -102,7 +102,7 @@ npm start
 |------|--------|
 | Abhishek | [@abhishekas10058](https://github.com/abhishekas10058) |
 | Aswani J | [@Aswanij](https://github.com/Aswanij) |
-| Member 3 | [@username](https://github.com/username) |
+| Abhinand S S | [@abhinandss7](https://github.com/abhinandss7) |
 | Member 4 | [@username](https://github.com/username) |
 
 
